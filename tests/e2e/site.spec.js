@@ -90,10 +90,10 @@ test('三维首帧耗时与帧率在预算内', async ({ page }) => {
   expect(cost).toBeLessThan(40);
 });
 
-test('星盘页面加载与表单可用', async ({ page }) => {
+test('星盘页面已归档：只留说明，不再加载排盘后端', async ({ page }) => {
   await page.goto('/astro/');
-  await expect(page.locator('#astro-form')).toBeVisible();
-  await expect(page.locator('#a-date')).toHaveValue('2000-01-01');
-  await expect(page.locator('#a-submit')).toBeEnabled();
+  await expect(page.locator('.archive-banner')).toBeVisible();
+  await expect(page.locator('#astro-form')).toHaveCount(0);
+  await expect(page.locator('#astro-wheel')).toHaveCount(0);
   await expect(page.locator('a[title="星盘"]')).toBeVisible();
 });

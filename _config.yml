@@ -94,14 +94,16 @@ deploy:
   type: ''
 
 # 星空主题注入
+# 2026-12 归档：站点已改为纯静态，不再注入任何后端地址（原 window.BLOG_COMMENTS_API / :8443 已删除）。
+# comments.css 现在只承载「归档横幅 + 评论关闭提示」的样式。
+# 想恢复真实评论：见 _config.stellar.yml 的 comments 段说明。
 inject:
   head:
     - '<script>try{if(!localStorage.getItem("Stellar.theme"))document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>'
     - '<link rel="stylesheet" href="/css/starfield.css?v=20261108">'
     - '<script src="/js/starfield.js?v=20261108" defer></script>'
-    - '<link rel="stylesheet" href="/css/comments.css?v=20261108">'
-    - '<script>window.BLOG_COMMENTS_API="https://starryjourney.duckdns.org:8443"</script>'
-    - '<script src="/js/comments.js?v=20261108" defer></script>'
+    - '<link rel="stylesheet" href="/css/comments.css?v=20261208">'
+    - '<script src="/js/comments.js?v=20261208" defer></script>'
     - '<link rel="alternate" type="application/atom+xml" title="Starry Journey · 每日简报" href="/news/atom.xml">'
 
 # 站点头像

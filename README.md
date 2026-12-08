@@ -1,5 +1,7 @@
 # Starry Journey · 个人站
 
+> **2026-12 归档**：站点已改为纯静态。评论、星盘、AI 解读与简报生成均已下线，详见 [../docs/ARCHIVE.md](../docs/ARCHIVE.md)。
+
 [![CI](https://github.com/Starry-Journey/Starry-Journey.github.io/actions/workflows/ci.yml/badge.svg)](https://github.com/Starry-Journey/Starry-Journey.github.io/actions/workflows/ci.yml)
 
 个人博客 + 每日资讯简报 + 太阳系互动地图 + 自建评论区 + 星盘与 AI 解读。
@@ -12,9 +14,8 @@
 
 - Hexo 7 + Stellar 主题，GitHub Actions 构建，GitHub Pages 托管
 - 太阳系页面：Canvas 2D + Three.js（本地 vendor，无 CDN 依赖）
-- 评论区：自建 C++ 聊天室服务 + nginx
-- AI 解读：Python + DeepSeek（星盘专属）
-- 内容管线：VPS 上的新闻雷达（systemd timer）
+- 评论 / 星盘 / AI 解读：**已归档**（2026-12 后端下线，页面改为静态说明与案例页）
+- 内容管线：news-radar 代码保留，可本地手动生成简报
 
 ## 本地开发
 

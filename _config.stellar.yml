@@ -241,6 +241,12 @@ search:
 
 
 ######## Comments ########
+# 2026-12 归档：自建评论服务已下线，service 留空 = 不渲染任何评论组件。
+# 恢复步骤（约 2 分钟）：
+#   1) 打开 https://giscus.app/zh-CN ，输入仓库 Starry-Journey/Starry-Journey.github.io
+#   2) 把页面给出的 data-repo-id / data-category-id 粘贴到下面的 giscus 段
+#   3) 把 service 改成 giscus
+#   4) 从 _config.yml 的 inject 里删掉 comments.js / comments.css 两行
 comments:
   service: # beaudar, utterances, giscus, twikoo, waline, artalk
   comment_title: 快来参与讨论吧~
@@ -270,7 +276,7 @@ comments:
   # https://giscus.app/zh-CN
   giscus:
     src: https://giscus.app/client.js
-    data-repo: xxx/xxx # [在此输入仓库]
+    data-repo: Starry-Journey/Starry-Journey.github.io # 2026-12 已填；启用前补齐下面两个 ID
     data-repo-id: # [在此输入仓库 ID]
     data-category: # [在此输入分类名]
     data-category-id:
